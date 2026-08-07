@@ -1,12 +1,13 @@
 # 🧑🏻‍💻 Olá! Eu sou o Kauã.
 
 ## 🚀 Sobre mim: 
-Desenvolvedor **Full-Stack** em constante evolução e aprendizado diário. Tenho **sólidos conhecimentos em lógica de programação** e desenvolvimento **web** utilizando ``HTML, CSS, JavaScript & Bootstrap``. Atualmente, foco no desenvolvimento de projetos integrando **``Java (Spring Boot) e Angular``**, aplicando conceitos de arquitetura e integração de sistemas. Sou aberto a novos desafios e busco continuamente expandir minha base técnica, possuindo também conhecimentos em **``Oracle SQL``**.
+Desenvolvedor **Full-Stack** em formação pela Fatec Sorocaba, com **sólidos conhecimentos em lógica de programação**, **orientação a objetos** e **desenvolvimento web** **``HTML5, CSS3, JavaScript``**. Experiência na criação de aplicações robustas com **``Java e Spring Boot``**, focando em arquitetura em camadas, **APIs RESTful** e operações CRUD bem estruturadas. Domínio das etapas de modelagem de classes e de bancos de dados relacionais (Oracle SQL). Atualmente expandindo conhecimentos no ecossistema Frontend com **``React``**, trazendo bagagem prática complementar em **``Angular``**.
+
 
 
 ## 🛠️ Habilidades: 
   - ### ``Geral``
-[![Skills](https://skillicons.dev/icons?i=java,angular,spring,mysql,linux)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,react,angular,spring,mysql,linux)](https://skillicons.dev)
 
   - ### ``Desenvolvimento Web``
 [![WebDevelopment](https://skillicons.dev/icons?i=html,css,js,ts,bootstrap)](https://skillicons.dev)
