@@ -19,20 +19,20 @@ Desenvolvedor **Full-Stack** em formação pela Fatec Sorocaba, com **sólidos c
 <img 
   align="left"
   alt="GitHub Stats"
-  src="https://github-stats-extended-frontend-gray-mu.vercel.app/api?username=kauanzin222&show_icons=true&theme=ocean_dark&rank_icon=github"
+  src="https://github-stats-extended-frontend-gray-mu.vercel.app/api?username=kauanzin222&show_icons=true&theme=catppuccin_latte&rank_icon=github"
 />
 
 <img 
   align="left"
   alt="GitHub Stats"
-  src="https://github-stats-extended-frontend-gray-mu.vercel.app/api/top-langs/?username=kauanzin222&theme=ocean_dark&layout=compact"
+  src="https://github-stats-extended-frontend-gray-mu.vercel.app/api/top-langs/?username=kauanzin222&theme=catppuccin_latte&layout=compact"
 />
 <br clear="left"/>
 
 ---
 
 ## 📌 Meus Pins Atuais:
-[![Readme Card](https://github-stats-extended-frontend-gray-mu.vercel.app/api/pin/?username=kauanzin222&repo=NovaVersao-CadastroProdutos-JavaSpring&theme=ocean_dark)](https://github.com/kauanzin222/NovaVersao-CadastroProdutos-JavaSpring)&nbsp;&nbsp;&nbsp;[![Readme Card](https://github-stats-extended-frontend-gray-mu.vercel.app/api/pin/?username=kauanzin222&repo=GISA-Projeto&theme=ocean_dark)](https://github.com/kauanzin222/GISA-Projeto)
+[![Readme Card](https://github-stats-extended-frontend-gray-mu.vercel.app/api/pin/?username=kauanzin222&repo=NovaVersao-CadastroProdutos-JavaSpring&theme=catppuccin_latte)](https://github.com/kauanzin222/NovaVersao-CadastroProdutos-JavaSpring)&nbsp;&nbsp;&nbsp;[![Readme Card](https://github-stats-extended-frontend-gray-mu.vercel.app/api/pin/?username=kauanzin222&repo=GISA-Projeto&theme=catppuccin_latte)](https://github.com/kauanzin222/GISA-Projeto)
 
 ---
 
