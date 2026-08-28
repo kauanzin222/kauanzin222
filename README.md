@@ -7,7 +7,7 @@ Desenvolvedor **Full-Stack** em formação pela Fatec Sorocaba, com **sólidos c
 
 ## 🛠️ Habilidades: 
   - ### ``Geral``
-[![Skills](https://skillicons.dev/icons?i=java,react,angular,spring,mysql,linux)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,react,angular,spring,postgres,mongodb)](https://skillicons.dev)
 
   - ### ``Desenvolvimento Web``
 [![WebDevelopment](https://skillicons.dev/icons?i=html,css,js,ts,bootstrap)](https://skillicons.dev)
