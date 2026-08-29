@@ -1,9 +1,7 @@
 # 🧑🏻‍💻 Olá! Eu sou o Kauã.
 
 ## 🚀 Sobre mim: 
-Desenvolvedor **Full-Stack** em formação pela Fatec Sorocaba, com **sólidos conhecimentos em lógica de programação**, **orientação a objetos** e **desenvolvimento web** **``HTML5, CSS3, JavaScript``**. Experiência na criação de aplicações robustas com **``Java e Spring Boot``**, focando em arquitetura em camadas, **APIs RESTful** e operações CRUD bem estruturadas. Domínio das etapas de modelagem de classes e de bancos de dados relacionais (Oracle SQL). Atualmente expandindo conhecimentos no ecossistema Frontend com **``React``**, trazendo bagagem prática complementar em **``Angular``**.
-
-
+Estudante de Análise e Desenvolvimento de Sistemas na Fatec Sorocaba, com sólida base em lógica de programação e desenvolvimento de aplicações de ponta a ponta. Experiência prática na criação de interfaces web responsivas e reativas com React e Angular, integradas a APIs RESTful escaláveis no ecossistema Java e Spring Boot. Domínio em arquitetura em camadas, Clean Code e modelagem de bancos de dados relacionais e NoSQL (PostgreSQL e MongoDB). Vivência com metodologias ágeis (Scrum) e controle de versão com Git/GitHub em projetos colaborativos, além de aplicação prática de ferramentas de Inteligência Artificial para ganho de produtividade. 
 
 ## 🛠️ Habilidades: 
   - ### ``Geral``
