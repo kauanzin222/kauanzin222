@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="20" viewBox="0 0 59 20" role="img" aria-label="Paper">
+  <title>Paper</title>
+  <rect width="59" height="20" fill="#161b22"/>
+  <g transform="translate(5, 3) scale(0.583333)">
+    <path fill="#7DA8F0" fill-rule="evenodd" d="M3 7H14V21H3ZM6 4H21V15H6Z"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <text x="385" y="140" textLength="310" transform="scale(.1)">Paper</text>
+  </g>
+</svg>
