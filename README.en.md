@@ -6,7 +6,7 @@
 
 **Software Engineering** · Systems Analysis Intern at **Bitize** · Sorocaba, Brazil
 
-[LinkedIn](https://www.linkedin.com/in/kauã-cardoso-25259b2b3) · [Portfolio](https://kauanzin222.github.io/Portfolio-React/) · [Email](mailto:kauaanthony.cardoso44@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/kauã-cardoso-25259b2b3) · [Portfolio](https://kauanzin222.github.io/Portfolio-React/) · [Email](mailto:kauaanthony.cardoso2@gmail.com)
 
 ---
 
